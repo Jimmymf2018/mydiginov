@@ -1,0 +1,28 @@
+
+.myinput{
+     width: 100px;
+       background: #ebf2df; 
+   } 
+   .mytext {
+     margin-bottom: 1em;
+     width: 210px;
+     border: 0;
+     padding: 10px;
+     background: #ebf2df; 
+   }
+   span {
+     display: inline-block;
+   }
+   
+   .form-control {
+    border: 1;
+    background: #ebf2df; 
+   } 
+
+.select2 {
+    width: 100% !important;
+}
+
+q {font-style: italic;}
+ 
+.author {color: #ebf2df; }   
